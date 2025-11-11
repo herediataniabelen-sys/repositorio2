@@ -1,2 +1,2 @@
 # repositorio2
-Respositoriopara practicar git
+Respositoriopara practicar git en Base de datos
